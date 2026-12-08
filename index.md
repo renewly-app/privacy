@@ -6,7 +6,7 @@ title: Privacy Policy – Renewly
 
 [Terms of Use](terms.md) · [Impressum / Legal Notice](impressum.md) · [Deutsch](datenschutz.md)
 
-Last updated: September 2, 2026
+Last updated: December 8, 2026
 
 This privacy policy applies to the Android app **Renewly**
 (package ID: `com.renewly.subscriptions`).
@@ -106,8 +106,10 @@ chosen in the Android system's own photo picker or document picker, which
 grants the app access to that single file only, and for a capture the camera
 app asks for whatever permissions it needs itself (see Section 4).
 
-Removing a receipt from an entry, or deleting the entry itself, also deletes
-the stored copy from your device. Uninstalling the app or clearing its data
+Removing a receipt from a payment entry, or deleting the payment entry itself,
+also deletes the stored copy from your device. Deleting a subscription, however,
+keeps the payments logged for it and their receipts in the payment history until
+you delete them there. Uninstalling the app or clearing its data
 removes all stored receipts.
 
 Unlike the rest of your data, a receipt is a file rather than a database row,
@@ -136,7 +138,7 @@ current app session. See
 If you use the Insights screen to display totals in a currency other
 than the one a subscription was entered in, the app fetches current
 exchange rates from the free, keyless Frankfurter API
-(`api.frankfurter.app`, based on European Central Bank reference
+(`api.frankfurter.dev`, based on European Central Bank reference
 rates) over the internet. The purpose of this request is solely to
 convert amounts between currencies for display; no subscription data
 or other personal data is included in or derived from this request,

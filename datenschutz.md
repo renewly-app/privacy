@@ -6,7 +6,7 @@ title: Datenschutzerklärung – Renewly
 
 [Nutzungsbedingungen](nutzungsbedingungen.md) · [Impressum](impressum.md) · [English](index.md)
 
-Stand: 2. September 2026
+Stand: 8. Dezember 2026
 
 Diese Datenschutzerklärung gilt für die Android-App **Renewly**
 (Paket-ID: `com.renewly.subscriptions`).
@@ -113,8 +113,10 @@ Android-Systems aus, die der App den Zugriff auf genau diese eine Datei
 einräumt; bei einer Aufnahme fragt die Kamera-App Ihres Geräts die
 Berechtigungen ab, die sie selbst benötigt (siehe Abschnitt 4).
 
-Entfernen Sie einen Beleg von einem Eintrag oder löschen Sie den Eintrag selbst,
-wird auch die gespeicherte Kopie von Ihrem Gerät gelöscht. Deinstallieren Sie
+Entfernen Sie einen Beleg von einem Zahlungseintrag oder löschen Sie den
+Zahlungseintrag selbst, wird auch die gespeicherte Kopie von Ihrem Gerät gelöscht.
+Löschen Sie dagegen ein Abonnement, bleiben die dazu erfassten Zahlungen und
+Belege in der Zahlungshistorie erhalten, bis Sie sie dort löschen. Deinstallieren Sie
 die App oder löschen Sie ihre Daten, werden alle gespeicherten Belege
 entfernt.
 
@@ -144,7 +146,7 @@ laufenden Sitzung im Arbeitsspeicher gehalten. Siehe die
 Wenn Sie im Auswertungsbereich Summen in einer anderen Währung anzeigen
 lassen als der, in der ein Eintrag erfasst wurde, ruft die App aktuelle
 Wechselkurse über die kostenlose, schlüssellose Frankfurter API ab
-(`api.frankfurter.app`, auf Grundlage der Referenzkurse der Europäischen
+(`api.frankfurter.dev`, auf Grundlage der Referenzkurse der Europäischen
 Zentralbank). Der Abruf dient allein der Umrechnung von Beträgen zur
 Anzeige; er enthält keine Ihrer Eingaben und keine anderen
 personenbezogenen Daten, sondern nur die Währungskennungen, die für die
